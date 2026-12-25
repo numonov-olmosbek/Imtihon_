@@ -401,3 +401,337 @@
     height: 450px;
     background-color: black;
 }
+
+
+@media (max-width: 360px) {
+    html,
+    body {
+        width: 100%;
+        max-width: 360px;
+        overflow-x: hidden;
+        background-color: #000000;
+    }
+
+    .header {
+        height: auto;
+        min-height: 520px;
+        padding: 16px;
+        position: relative;
+    }
+
+    .header__logo {
+        width: 40px;
+        height: 40px;
+        margin: 0;
+    }
+
+    .header__menu__box {
+        display: none;
+    }
+
+    .header__language__box {
+        margin: 0;
+        gap: 12px;
+        align-items: center;
+        position: absolute;
+        top: 22px;
+        right: 16px;
+    }
+
+    .header__game {
+        width: 24px;
+        height: 24px;
+    }
+
+    .head__section {
+        padding: 110px 16px 32px;
+        text-align: center;
+    }
+
+    .head__section__title {
+        margin: 0;
+        font-size: 36px;
+    }
+
+    .head__section__text {
+        margin: 12px auto 0;
+        font-size: 16px;
+        max-width: 280px;
+    }
+
+    .head__section__btn {
+        margin: 20px auto 0;
+        display: block;
+        width: 100%;
+        max-width: 270px;
+        height: 48px;
+        font-size: 14px;
+    }
+
+    .head__section__box {
+        margin: 90px auto 0;
+        display: flex;
+        justify-content: center;
+    }
+
+    .head__section__icon {
+        width: 48px;
+        height: 24px;
+    }
+
+    .featured__section {
+        height: auto;
+        padding: 48px 16px;
+    }
+
+    .featured__section__box {
+        margin: 0;
+    }
+
+    .featured__section__sos {
+        font-size: 18px;
+    }
+
+    .featured__section__title {
+        width: 100%;
+        margin: 6px 0 0;
+        font-size: 36px;
+        line-height: 1.05;
+    }
+
+    .featured__section__line {
+        width: 100%;
+        margin: 14px 0 0;
+        height: 2px;
+    }
+
+    .featured__section__textbox {
+        margin-top: 20px;
+    }
+
+    .featured__section__text,
+    .featured__section__twotext {
+        width: 100%;
+        margin: 12px 0 0;
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .featured__section__imgbox {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        margin-top: 24px;
+    }
+
+    .featured__section__image {
+        width: 100%;
+        max-width: 320px;
+        height: 240px;
+        margin: 0;
+        object-fit: cover;
+        border-radius: 6px;
+    }
+
+    .featured__section__skip {
+        margin: 0;
+    }
+
+    .middle__section {
+        position: relative;
+        padding: 48px 16px;
+    }
+
+    .middle__section__bgimg {
+        position: relative;
+        width: 100%;
+        height: 260px;
+        object-fit: cover;
+        opacity: 0.45;
+    }
+
+    .middle__section__answer, .middle__section__title, .middle__section__yellow, .middle__section__text, .middle__section__twoyellow, .middle__section__threeyellow {
+        width: 100%;
+        margin: 0;
+        position: relative;
+        z-index: 2;
+    }
+
+    .middle__section__answer {
+        margin-top: -210px;
+        font-size: 16px;
+    }
+
+    .middle__section__title {
+        margin-top: 4px;
+        font-size: 38px;
+    }
+
+    .middle__section__yellow {
+        margin-top: 120px;
+        font-size: 20px;
+    }
+
+    .middle__section__text {
+        margin-top: 6px;
+        font-size: 13px;
+        line-height: 1.45;
+    }
+
+    .middle__section__twoyellow, .middle__section__threeyellow {
+        margin-top: 16px;
+        font-size: 20px;
+    }
+
+    .pro__section {
+        position: relative;
+        padding: 48px 16px;
+    }
+
+    .pro__section__bg {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        object-fit: cover;
+        opacity: 0.35;
+    }
+
+    .pro__section__answer,
+    .pro__section__title,
+    .pro__section__pros {
+        position: relative;
+        z-index: 2;
+        margin: 0;
+        width: 100%;
+    }
+
+    .pro__section__answer {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .pro__section__title {
+        margin-top: 6px;
+        font-size: 34px;
+        line-height: 1.05;
+        text-align: center;
+    }
+
+    .pro__section__pros {
+        margin-top: 24px;
+        height: auto;
+    }
+
+    .answer__section {
+        position: relative;
+        padding: 48px 16px;
+    }
+
+    .answer__section__bg {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        object-fit: cover;
+        opacity: 0.35;
+    }
+
+    .answer__section__box,
+    .answer__section__answer,
+    .answer__section__question {
+        position: relative;
+        z-index: 2;
+        margin: 0;
+        width: 100%;
+        height: auto;
+    }
+
+    .answer__section__question {
+        margin-top: 20px;
+    }
+
+    .foot__section {
+        position: relative;
+        padding: 48px 16px;
+    }
+
+    .foot__section__bg {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        object-fit: cover;
+        opacity: 0.3;
+    }
+
+    .foot__section__skullbox,
+    .foot__section__skull,
+    .foot__section__question,
+    .foot__section__title,
+    .foot__section__text,
+    .foot__section__form,
+    .foot__section__box {
+        position: relative;
+        z-index: 2;
+        margin: 0;
+        width: 100%;
+    }
+
+    .foot__section__skull {
+        max-width: 220px;
+        height: auto;
+        display: block;
+        margin: 0 auto 20px;
+    }
+
+    .foot__section__question {
+        font-size: 16px;
+    }
+
+    .foot__section__title {
+        margin-top: 6px;
+        font-size: 34px;
+        line-height: 1.05;
+    }
+
+    .foot__section__text {
+        margin-top: 14px;
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .foot__section__form {
+        flex-direction: column;
+        gap: 12px;
+        margin-top: 20px;
+    }
+
+    .foot__section__box input {
+        width: 100%;
+        height: 50px;
+        padding: 0 12px;
+        background-color: #1f2226;
+        border: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .foot__section__btn {
+        width: 100%;
+        height: 50px;
+        margin: 0;
+    }
+
+    .footer {
+        height: auto;
+        padding: 24px 16px;
+    }
+
+    .footer__img {
+        width: 100%;
+        height: auto;
+        margin: 0;
+    }
+}
