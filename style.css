@@ -1,0 +1,403 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header {
+    background-image: url(./img/img.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 150vh;
+    width: 100%;
+}
+
+.header__logo {
+    width: 55px;
+    height: 55px;
+    margin-left: 122px;
+    margin-top: 21px;
+}
+
+.header__text {
+    font-weight: 700;
+    font-size: 12px;
+    font-family: OpenSans, sans-serif;
+    color: #FFFFFF;
+    text-transform: uppercase;
+}
+
+.header__menu__box {
+    display: flex;
+    gap: 30px;
+    margin-left: 450px;
+    margin-top: -35px;
+}
+
+.header__language__box {
+    display: flex;
+    gap: 30px;
+    margin-left: 1143px;
+    margin-top: -18px;
+}
+
+.header__select {
+    background-color: transparent;
+    border: none;
+    font-size: 12px;
+    font-family: OpenSans, sans-serif;
+    font-weight: 700;
+    color: #FFFFFF;
+}
+
+.head__section__title {
+    font-family: Bebas Neue, sans-serif;
+    font-weight: 700;
+    font-size: 80px;
+    color: #FFFFFF;
+    margin-top: -800px;
+    margin-left: 325px;
+}
+
+.head__section__text {
+    font-family: Bebas Neue, sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    margin-left: 460px;
+    margin-top: 7px;
+    color: #FFFFFF;
+}
+
+.head__section__btn {
+    font-family: OpenSans, sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    width: 260px;
+    height: 60px;
+    background-color: #F3AF34;
+    border-radius: 5px;
+    margin-top: 29px;
+    margin-left: 620px;
+}
+
+.head__section__icon {
+    width: 68px;
+    height: 33px;
+}
+
+.head__section__box {
+    margin-top: 500px;
+    margin-left: 715px;
+}
+
+.featured__section {
+    background-image: url(./img/img_5.png);
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 961px;
+    padding-top: 42px;
+}
+
+.featured__section__sos {
+    text-transform: uppercase;
+    font-family: Bebas Neue, sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    color: #FFFFFF;
+}
+
+.featured__section__box {
+    margin-left: 60px;
+    margin-top: 200px;
+}
+
+.featured__section__title {
+    text-transform: uppercase;
+    font-family: Bebas Neue, sans-serif;
+    font-weight: 700;
+    font-size: 80px;
+    color: #FFFFFF;
+    width: 700px;
+    margin-left: 50px;
+}
+
+.featured__section__text {
+    font-family: OpenSans, sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    width: 336px;
+    color: #FFFFFF;
+    margin-left: 400px;
+}
+
+.featured__section__twotext {
+    font-family: OpenSans, sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    width: 300px;
+    color: #FFFFFF;
+    margin-top: 12px;
+    margin-left: 400px;
+}
+
+.featured__section__image {
+    width: 503px;
+    height: 650px;
+    margin-left: 850px;
+    margin-top: -490px;
+}
+
+.featured__section__textbox {
+    margin-top: 80px;
+}
+
+.featured__section__line {
+    width: 550px;
+    height: 4px;
+    background-color: white;
+    margin-left: 50px;
+    margin-top: 4px;
+}
+
+.featured__section__skip {
+    width: 20px;
+    height: 34px;
+    margin-left: 49px;
+    margin-top: -200px;
+}
+
+.featured__section__imgbox {
+    display: flex;
+}
+
+.middle__section__bgimg {
+    background-image: url(./img/img_6.png);
+    background-size: contain;
+    background-position: center;
+    width: 100%;
+    height: 960px;
+}
+
+.middle__section__answer {
+    font-family: Bebas Neue, sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    color: black;
+    margin-left: 801px;
+    margin-top: -800px;
+    color: white;
+}
+
+.middle__section__title {
+    font-family: Bebas Neue, sans-serif;
+    font-weight: 700;
+    font-size: 80px;
+    color: #FFFFFF;
+    margin-left: 797px;
+    margin-top: 9px;
+}
+
+.middle__section__yellow {
+    font-family: Bebas Neue, sans-serif;
+    font-weight: 700;
+    font-size: 36px;
+    color: #FFB548;
+    margin-left: 809px;
+    margin-top: 71px;
+}
+
+
+.middle__section__text {
+    font-family: Open Sans, sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    width: 383px;
+    color: #FFFFFF;
+    margin-left: 815px;
+    margin-top: 5px;
+}
+
+.middle__section__twoyellow {
+    font-family: Bebas Neue, sans-serif;
+    font-weight: 700;
+    font-size: 36px;
+    color: #FFB548;
+    margin-left: 809px;
+    margin-top: 28px;
+}
+
+.middle__section__threeyellow {
+    font-family: Bebas Neue, sans-serif;
+    font-weight: 700;
+    font-size: 36px;
+    color: #FFB548;
+    margin-left: 811px;
+    margin-top: 37px;
+}
+
+.pro__section__bg{
+    background-image: url(./img/img_9.png);
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 960px;
+    margin-top: 318px;
+}
+
+.pro__section__pros{
+    width: 573px;
+    height: 400px;
+    margin-top: 133px;
+    margin-left: 120px;
+}
+
+.pro__section__title{
+    font-family: Bebas Neue, sans-serif;
+    font-weight: 700;
+    font-size: 80px;
+    color: #FFFFFF;
+    text-transform: uppercase;
+    margin-left: 330px;
+}
+
+.pro__section__answer{
+    font-family: OpenSans, sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    color: #FFFFFF;
+    margin-left: 566px;
+    margin-top: -820px;
+}
+
+
+.answer__section__bg{
+    background-image: url(./img/img_11.png);
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 960px;
+    margin-top: 154px;
+}
+
+.answer__section__answer{
+    width: 438px;
+    height: 387px;
+    margin-left: 119px;
+}
+
+.answer__section__box{
+    margin-top: -667px;
+}
+
+.answer__section__question{
+    width: 639px;
+    height: 652px;
+    margin-left: 723px;
+    margin-top: -570px;
+}
+
+.foot__section__bg{
+    background-image: url(./img/img_14.png);
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 960px;
+    margin-top: 182px;
+}
+
+
+.foot__section__skull{
+    width: 445px;
+    height: 694px;
+    margin-left: 165px;
+}
+
+.foot__section__skullbox{
+    margin-top: -800px;
+}
+
+.foot__section__question{
+    font-family: Bebas Neue, sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    color: #FFFFFF;
+    margin-left: 676px;
+    margin-top: -545px;
+    text-transform: uppercase;
+}
+
+.foot__section__title{
+    font-family: Bebas Neue, sans-serif;
+    font-weight: 700;
+    font-size: 60px;
+    color: #FFFFFF;
+    margin-left: 673px;
+    margin-top: 9px;
+}
+
+.foot__section__text{
+    font-family: Open Sans, sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    color: #FFFFFF;
+    margin-left: 675px;
+    margin-top: 46px;
+    width: 650px;
+}
+
+
+
+.foot__section__form {
+    display: flex;
+    gap: 16px;
+}
+
+.foot__section__box {
+    margin-top: 132px;
+    margin-left: 675px;
+}
+
+.foot__section__box label {
+    display: block;
+    font-size: 13px;
+    color: gray;
+}
+
+.foot__section__box input {
+    width: 367px;
+    height: 60px;
+    background-color: transparent;
+    color: #F3AF34;
+    font-size: 17px;
+    border-radius: 5px;
+    border: none;
+    background-color: grey;
+
+}
+
+.foot__section__btn {
+    width: 260px;
+    height: 60px;
+    background-color: #F3AF34;
+    color: black;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    margin-top: 148px;
+}
+
+.footer__img{
+    width: 100%;
+    height: 233px;
+    margin-top: 200px;
+}
+
+.footer{
+    width: 100%;
+    height: 450px;
+    background-color: black;
+}
